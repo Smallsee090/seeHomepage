@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/home/home.css">
+</head>
+
+<body>
+    <!-- Information -->
+    <div>
+        <h1 class="home text-5xl font-mono">Home</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.<br> Ipsam dolorum deleniti, distinctio a quod quis
+            reprehenderit totam repellat tempora voluptatem!</p>
+    </div>
+
+    
+    <div class="homeImage">
+        <img src="https://i.kym-cdn.com/photos/images/newsfeed/002/673/893/f7c.jpg">
+        <button id="add" class="defualt">Follow</button>
+        <img src="" alt="">
+    </div>
+    
+    <div>
+        <a href="/index.html">Go To Index</a>
+    </div>
+
+    <script>
+        document.getElementById("add").addEventListener("click", myClick)
+        const toggle = document.getElementById("add");
+        let x = 0;
+        function myClick(){
+            toggle.classList.toggle("toggleClass")
+        }
+    </script>
+</body>
+
+</html>

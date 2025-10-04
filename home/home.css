@@ -1,0 +1,47 @@
+h1 {
+    color: rgb(189, 39, 39);
+    margin: 50px 0px 10px 30px;
+    text-align: center;
+}
+
+p {
+    color: rgb(188, 26, 26);
+    margin: 50px 50px;
+    background-color: rgba(248, 121, 121, 0.49);
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+body {
+    background-color: rgba(255, 189, 58, 0.296);
+}
+
+.homeImage {
+    display: flex;
+    margin: 0px 20px 35px 100px;
+    box-shadow: 0 0 25px 5px rgba(0, 0, 0, 0.4);
+    width: 400px;
+    background-color: white;
+    flex-direction: column;
+    button:hover{
+        cursor: pointer;
+    }
+    .defualt{
+        background-color: rgba(255, 0, 0, 0.937);
+        color: white;
+        padding: 20px;
+    }
+    .toggleClass{
+        background-color: rgba(255, 0, 0, 0.612);
+        color: white;
+        padding: 20px;
+    }
+    img {
+        width: auto;
+    }
+}
+
+a {
+    margin: 0px 0px 0px 210px;
+}
